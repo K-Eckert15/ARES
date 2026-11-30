@@ -51,10 +51,11 @@
 			)
 			(layer "dielectric 1"
 				(type "core")
+				(color "FR4 natural")
 				(thickness 1.51)
-				(material "FR4")
-				(epsilon_r 4.5)
-				(loss_tangent 0.02)
+				(material "RO4350B")
+				(epsilon_r 3.66)
+				(loss_tangent 0.0031)
 			)
 			(layer "B.Cu"
 				(type "copper")
@@ -89,6 +90,7 @@
 		)
 		(capping no)
 		(filling no)
+		(zone_defaults)
 		(grid_origin 22.818392 138.0569)
 		(pcbplotparams
 			(layerselection 0x00000000_00000000_55555555_5755f5ff)
@@ -2898,7 +2900,7 @@
 			(extension_offset 0.5)
 			(keep_text_aligned yes)
 		)
-		(gr_text "37.592"
+		(gr_text "1.48"
 			(at 136.388064 87.2569 90)
 			(layer "User.1")
 			(uuid "0a195809-5ef6-435e-aca0-ccd158c7c169")
@@ -2936,7 +2938,7 @@
 			(extension_offset 0.5)
 			(keep_text_aligned yes)
 		)
-		(gr_text "18.796"
+		(gr_text "0.74"
 			(at 34.918392 96.6549 90)
 			(layer "User.1")
 			(uuid "0f827e28-6f66-401c-acec-a27ad5d36141")
@@ -2974,7 +2976,7 @@
 			(extension_offset 0.5)
 			(keep_text_aligned yes)
 		)
-		(gr_text "27.94"
+		(gr_text "1.1"
 			(at 56.068064 112.3109 0)
 			(layer "User.1")
 			(uuid "1a5795ef-f17b-447a-ad88-13db58611e68")
@@ -3012,7 +3014,7 @@
 			(extension_offset 0.5)
 			(keep_text_aligned yes)
 		)
-		(gr_text "19.2797"
+		(gr_text "0.759"
 			(at 32.458228 109.6019 0)
 			(layer "User.1")
 			(uuid "1f981d63-27d8-41fa-8441-1c2561ce1601")
@@ -3050,7 +3052,7 @@
 			(extension_offset 0.5)
 			(keep_text_aligned yes)
 		)
-		(gr_text "50.8"
+		(gr_text "2"
 			(at 283.518392 61.8569 90)
 			(layer "User.1")
 			(uuid "4b594c81-20e7-4bb2-92ef-bcf60f57c039")
@@ -3088,7 +3090,7 @@
 			(extension_offset 0.5)
 			(keep_text_aligned yes)
 		)
-		(gr_text "254"
+		(gr_text "10"
 			(at 149.818392 142.121166 0)
 			(layer "User.1")
 			(uuid "5c56c0b4-9080-42e5-869c-92b97fba0467")
@@ -3126,7 +3128,7 @@
 			(extension_offset 0.5)
 			(keep_text_aligned yes)
 		)
-		(gr_text "34.56"
+		(gr_text "1.3606"
 			(at 87.318064 117.8569 0)
 			(layer "User.1")
 			(uuid "7be9493a-ae14-4d2b-8f2b-e48ec0b821b5")
@@ -3164,7 +3166,7 @@
 			(extension_offset 0.5)
 			(keep_text_aligned yes)
 		)
-		(gr_text "19.2803"
+		(gr_text "0.7591"
 			(at 267.178228 110.2369 0)
 			(layer "User.1")
 			(uuid "7bf97b0a-3c1e-4e10-a34f-2dff9778a01c")
@@ -3202,7 +3204,7 @@
 			(extension_offset 0.5)
 			(keep_text_aligned yes)
 		)
-		(gr_text "37.592"
+		(gr_text "1.48"
 			(at 73.888064 87.2569 90)
 			(layer "User.1")
 			(uuid "850228d0-b8ae-4a2e-90f7-aec4d677b2b8")
@@ -3240,7 +3242,7 @@
 			(extension_offset 0.5)
 			(keep_text_aligned yes)
 		)
-		(gr_text "37.592"
+		(gr_text "1.48"
 			(at 261.388064 87.2569 90)
 			(layer "User.1")
 			(uuid "9550bfdb-4414-4082-ba3e-511540c6e82f")
@@ -3278,7 +3280,7 @@
 			(extension_offset 0.5)
 			(keep_text_aligned yes)
 		)
-		(gr_text "32.004"
+		(gr_text "1.26"
 			(at 18.164492 52.4589 90)
 			(layer "User.1")
 			(uuid "989bb60e-802f-43ca-bde2-ee9824ba39b1")
@@ -3316,7 +3318,7 @@
 			(extension_offset 0.5)
 			(keep_text_aligned yes)
 		)
-		(gr_text "27.94"
+		(gr_text "1.1"
 			(at 243.568064 112.3109 0)
 			(layer "User.1")
 			(uuid "9d0294df-abf7-427e-911d-8d373eefab19")
@@ -3354,7 +3356,7 @@
 			(extension_offset 0.5)
 			(keep_text_aligned yes)
 		)
-		(gr_text "50.8"
+		(gr_text "2"
 			(at 282.653392 112.6569 90)
 			(layer "User.1")
 			(uuid "a7ed29cc-8b57-4b8b-ba9f-22d44260346f")
@@ -3392,7 +3394,7 @@
 			(extension_offset 0.5)
 			(keep_text_aligned yes)
 		)
-		(gr_text "27.94"
+		(gr_text "1.1"
 			(at 118.568064 112.3109 0)
 			(layer "User.1")
 			(uuid "a800207d-6c5d-4d40-9895-7bd557c7f5c6")
@@ -3430,7 +3432,7 @@
 			(extension_offset 0.5)
 			(keep_text_aligned yes)
 		)
-		(gr_text "62.5"
+		(gr_text "2.4606"
 			(at 101.288064 63.8819 0)
 			(layer "User.1")
 			(uuid "af04e93a-9e72-47c5-a8c3-48a215f9aca7")
@@ -3468,7 +3470,7 @@
 			(extension_offset 0.5)
 			(keep_text_aligned yes)
 		)
-		(gr_text "27.94"
+		(gr_text "1.1"
 			(at 181.068064 112.3109 0)
 			(layer "User.1")
 			(uuid "b4a329f2-2608-4719-854b-4b1c2fbfa4e0")
@@ -3506,7 +3508,7 @@
 			(extension_offset 0.5)
 			(keep_text_aligned yes)
 		)
-		(gr_text "32.004"
+		(gr_text "1.26"
 			(at 15.218392 122.0549 90)
 			(layer "User.1")
 			(uuid "c79b6ff1-256a-4881-b117-fa55c5a8dc52")
@@ -3544,7 +3546,7 @@
 			(extension_offset 0.5)
 			(keep_text_aligned yes)
 		)
-		(gr_text "101.6"
+		(gr_text "4"
 			(at 280.545192 87.2569 90)
 			(layer "User.1")
 			(uuid "d971f552-b14b-49e8-92a8-062c8b3f96d8")
@@ -3582,7 +3584,7 @@
 			(extension_offset 0.5)
 			(keep_text_aligned yes)
 		)
-		(gr_text "86.36"
+		(gr_text "3.4"
 			(at 3.268392 87.2569 90)
 			(layer "User.1")
 			(uuid "db526ea4-7179-494f-b3d2-37e816281ef8")
@@ -3620,7 +3622,7 @@
 			(extension_offset 0.5)
 			(keep_text_aligned yes)
 		)
-		(gr_text "37.592"
+		(gr_text "1.48"
 			(at 198.888064 87.2569 90)
 			(layer "User.1")
 			(uuid "deb0781a-fb90-4e86-bb7f-1e6df7a83643")
@@ -3658,7 +3660,7 @@
 			(extension_offset 0.5)
 			(keep_text_aligned yes)
 		)
-		(gr_text "18.796"
+		(gr_text "0.74"
 			(at 34.918392 77.8589 90)
 			(layer "User.1")
 			(uuid "e5429202-322e-407a-86e0-bf58f9789c32")
@@ -3696,7 +3698,7 @@
 			(extension_offset 0.5)
 			(keep_text_aligned yes)
 		)
-		(gr_text "10.1548"
+		(gr_text "0.3998"
 			(at 47.175472 108.3069 0)
 			(layer "User.1")
 			(uuid "fac9cf41-5f8c-4ab6-ae53-5e705edb1500")
@@ -3734,7 +3736,7 @@
 			(extension_offset 0.5)
 			(keep_text_aligned yes)
 		)
-		(gr_text "238.76"
+		(gr_text "9.4"
 			(at 149.818392 28.2069 0)
 			(layer "User.1")
 			(uuid "fb38d148-c985-473d-bb8a-0c9392a8c28b")
