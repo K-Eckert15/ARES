@@ -3,14 +3,14 @@
     "GenerationSoftware": {
       "Vendor": "KiCad",
       "Application": "Pcbnew",
-      "Version": "10.0.5"
+      "Version": "10.0.3"
     },
-    "CreationDate": "2026-08-24T21:40:42-04:00"
+    "CreationDate": "2026-12-04T12:08:03-05:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
-      "Name": "Brand-X",
-      "GUID": "4272616e-642d-4582-9e6b-696361645f70",
+      "Name": "COMET",
+      "GUID": "434f4d45-542e-46b6-9963-61645f706362",
       "Revision": "rev?"
     },
     "Size": {
@@ -18,79 +18,80 @@
       "Y": 25.45
     },
     "LayerNumber": 4,
-    "BoardThickness": 1.6,
-    "Finish": "None"
+    "BoardThickness": 1.5592,
+    "Finish": "None",
+    "ImpedanceControlled": true
   },
   "DesignRules": [
     {
       "Layers": "Outer",
-      "PadToPad": 0.0,
-      "PadToTrack": 0.0,
-      "TrackToTrack": 0.0,
-      "MinLineWidth": 0.127
+      "PadToPad": 0.1397,
+      "PadToTrack": 0.1397,
+      "TrackToTrack": 0.1397,
+      "MinLineWidth": 0.2
     },
     {
       "Layers": "Inner",
       "PadToPad": 0.0,
       "PadToTrack": 0.0,
-      "TrackToTrack": 0.0,
-      "TrackToRegion": 0.3,
-      "RegionToRegion": 0.3
+      "TrackToTrack": 0.1397,
+      "TrackToRegion": 0.1397,
+      "RegionToRegion": 0.1397
     }
   ],
   "FilesAttributes": [
     {
-      "Path": "Brand-X-F_Cu.gbr",
+      "Path": "COMET-F_Cu.gbr",
       "FileFunction": "Copper,L1,Top",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "Brand-X-In1_Cu.gbr",
+      "Path": "COMET-In1_Cu.gbr",
       "FileFunction": "Copper,L2,Inr",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "Brand-X-In2_Cu.gbr",
+      "Path": "COMET-In2_Cu.gbr",
       "FileFunction": "Copper,L3,Inr",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "Brand-X-B_Cu.gbr",
+      "Path": "COMET-B_Cu.gbr",
       "FileFunction": "Copper,L4,Bot",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "Brand-X-F_Paste.gbr",
+      "Path": "COMET-F_Paste.gbr",
       "FileFunction": "SolderPaste,Top",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "Brand-X-B_Paste.gbr",
+      "Path": "COMET-B_Paste.gbr",
       "FileFunction": "SolderPaste,Bot",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "Brand-X-F_Silkscreen.gbr",
+      "Path": "COMET-F_Silkscreen.gbr",
       "FileFunction": "Legend,Top",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "Brand-X-B_Silkscreen.gbr",
+      "Path": "COMET-B_Silkscreen.gbr",
       "FileFunction": "Legend,Bot",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "Brand-X-F_Mask.gbr",
+      "Path": "COMET-F_Mask.gbr",
       "FileFunction": "SolderMask,Top",
       "FilePolarity": "Negative"
     },
     {
-      "Path": "Brand-X-B_Mask.gbr",
+      "Path": "COMET-B_Mask.gbr",
       "FileFunction": "SolderMask,Bot",
       "FilePolarity": "Negative"
     },
     {
-      "Path": "Brand-X-Edge_Cuts.gbr",
+      "Path": "COMET-Edge_Cuts.gbr",
       "FileFunction": "Profile",
       "FilePolarity": "Positive"
     }
@@ -112,43 +113,68 @@
     },
     {
       "Type": "Copper",
-      "Thickness": 0.035,
+      "Thickness": 0.0343,
       "Name": "F.Cu"
     },
     {
       "Type": "Dielectric",
-      "Thickness": 0.1,
-      "Material": "FR4",
-      "Name": "F.Cu/In1.Cu",
-      "Notes": "Type: dielectric layer 1 (from F.Cu to In1.Cu)"
+      "Color": "R109G116B75",
+      "Thickness": 0.1219,
+      "Material": "2116",
+      "DielectricConstant": "4.5",
+      "Name": "F.Cu/In1.Cu (1/2)",
+      "Notes": "Type: dielectric layer 1 - 1/2 (from F.Cu to In1.Cu)"
+    },
+    {
+      "Type": "Dielectric",
+      "Color": "R109G116B75",
+      "Thickness": 0.0838,
+      "Material": "2113",
+      "DielectricConstant": "3.3",
+      "Name": "F.Cu/In1.Cu (2/2)",
+      "Notes": "Type: dielectric layer 1 - 2/2 (from F.Cu to In1.Cu)"
     },
     {
       "Type": "Copper",
-      "Thickness": 0.035,
+      "Thickness": 0.0343,
       "Name": "In1.Cu"
     },
     {
       "Type": "Dielectric",
-      "Thickness": 1.24,
+      "Color": "R109G116B75",
+      "Thickness": 0.9906,
       "Material": "FR4",
+      "DielectricConstant": "4.6",
+      "LossTangent": "0.02",
       "Name": "In1.Cu/In2.Cu",
       "Notes": "Type: dielectric layer 2 (from In1.Cu to In2.Cu)"
     },
     {
       "Type": "Copper",
-      "Thickness": 0.035,
+      "Thickness": 0.0343,
       "Name": "In2.Cu"
     },
     {
       "Type": "Dielectric",
-      "Thickness": 0.1,
-      "Material": "FR4",
-      "Name": "In2.Cu/B.Cu",
-      "Notes": "Type: dielectric layer 3 (from In2.Cu to B.Cu)"
+      "Color": "R109G116B75",
+      "Thickness": 0.0838,
+      "Material": "2113",
+      "DielectricConstant": "4.2",
+      "Name": "In2.Cu/B.Cu (1/2)",
+      "Notes": "Type: dielectric layer 3 - 1/2 (from In2.Cu to B.Cu)"
+    },
+    {
+      "Type": "Dielectric",
+      "Color": "R109G116B75",
+      "Thickness": 0.1219,
+      "Material": "2116",
+      "DielectricConstant": "4.5",
+      "Name": "In2.Cu/B.Cu (2/2)",
+      "Notes": "Type: dielectric layer 3 - 2/2 (from In2.Cu to B.Cu)"
     },
     {
       "Type": "Copper",
-      "Thickness": 0.035,
+      "Thickness": 0.0343,
       "Name": "B.Cu"
     },
     {

@@ -595,7 +595,7 @@
       "gencad": "",
       "idf": "",
       "netlist": "./",
-      "plot": "Brand-X_Gerber/",
+      "plot": "COMET_V4_Production/",
       "pos_files": "",
       "specctra_dsn": "",
       "step": "COMET.step",
